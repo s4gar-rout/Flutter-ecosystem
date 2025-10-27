@@ -70,17 +70,17 @@ main {
     box-shadow: 0px 1px 4px rgba(0, 0, 0, 0.223);
 
     .nav-left {
-      padding: 1rem;
-      margin-left: 1rem;
+      padding: 2vh;
+      margin-left: 1vw;
 
       img {
-        height: 1.5rem;
+        height: 2vw;
       }
     }
 
     .nav-right {
       @include flx-itm(center);
-      gap: 1.3rem;
+      gap: 2vw;
 
       h1 {
         @include fnt-stl(font1, 1vw, 900);
@@ -89,12 +89,12 @@ main {
 
       button {
         @include btn();
-        @include fnt-stl(font1, 0.7rem, 900);
-        margin-right: 2rem;
+        @include fnt-stl(font1, 1vw, 500);
+        margin-right: 2vw;
       }
 
       i {
-        font-size: 0.8rem;
+        font-size: 1.3vw;
       }
     }
     .menu-i {
@@ -107,22 +107,22 @@ main {
     background: linear-gradient(35deg, #fcdde8, #f3fcff 60%);
 
     .hero {
-      padding-top: 7rem;
+      padding-top: 20vh;
       width: 100%;
       @include flx-itm(center);
 
       .hero-left {
-        padding-top: 5rem;
+        padding-top: 8vw;
         width: 50%;
-        margin-bottom: 6rem;
+        margin-bottom: 10vw;
         @include flx-itm(center);
 
         h1 {
-          @include fnt-stl(font1, 4.7vw, 900);
+          @include fnt-stl(font1, 5vw, 900);
           color: black;
           line-height: 1;
-          margin-left: 7rem;
-          width: 80%;
+          margin-left: 7vw;
+          width: 60%;
         }
       }
 
@@ -136,9 +136,9 @@ main {
     }
 
     .page1-btm {
-      margin-top: 4.5rem;
+      margin-top: 4vw;
       @include flx-itm(center);
-      padding-bottom: 3rem;
+      padding-bottom: 7vw;
 
       P {
         @include fnt-stl(font1, 2.5vw, 300);
@@ -150,7 +150,7 @@ main {
 
   .page2 {
     width: 100%;
-    padding: 3rem 4rem;
+    padding: 3vw 4vw;
 
     .card-container {
       @include flx-itm();
@@ -515,7 +515,7 @@ main {
       }
       ul {
         @include flx-itm(center);
-        gap: 1.3rem;
+        gap: 2vw;
 
         li {
           list-style: none;

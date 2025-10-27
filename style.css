@@ -49,17 +49,17 @@ main nav {
   box-shadow: 0px 1px 4px rgba(0, 0, 0, 0.223);
 }
 main nav .nav-left {
-  padding: 1rem;
-  margin-left: 1rem;
+  padding: 2vh;
+  margin-left: 1vw;
 }
 main nav .nav-left img {
-  height: 1.5rem;
+  height: 2vw;
 }
 main nav .nav-right {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 1.3rem;
+  gap: 2vw;
 }
 main nav .nav-right h1 {
   font-family: font1;
@@ -74,12 +74,12 @@ main nav .nav-right button {
   border: none;
   border-radius: 2rem;
   font-family: font1;
-  font-size: 0.7rem;
-  font-weight: 900;
-  margin-right: 2rem;
+  font-size: 1vw;
+  font-weight: 500;
+  margin-right: 2vw;
 }
 main nav .nav-right i {
-  font-size: 0.8rem;
+  font-size: 1.3vw;
 }
 main nav .menu-i {
   display: none;
@@ -89,28 +89,28 @@ main .page1 {
   background: linear-gradient(35deg, #fcdde8, #f3fcff 60%);
 }
 main .page1 .hero {
-  padding-top: 7rem;
+  padding-top: 20vh;
   width: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 main .page1 .hero .hero-left {
-  padding-top: 5rem;
+  padding-top: 8vw;
   width: 50%;
-  margin-bottom: 6rem;
+  margin-bottom: 10vw;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 main .page1 .hero .hero-left h1 {
   font-family: font1;
-  font-size: 4.7vw;
+  font-size: 5vw;
   font-weight: 900;
   color: black;
   line-height: 1;
-  margin-left: 7rem;
-  width: 80%;
+  margin-left: 7vw;
+  width: 60%;
 }
 main .page1 .hero .hero-right {
   width: 50%;
@@ -119,11 +119,11 @@ main .page1 .hero .hero-right img {
   width: 80%;
 }
 main .page1 .page1-btm {
-  margin-top: 4.5rem;
+  margin-top: 4vw;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding-bottom: 3rem;
+  padding-bottom: 7vw;
 }
 main .page1 .page1-btm P {
   font-family: font1;
@@ -134,7 +134,7 @@ main .page1 .page1-btm P {
 }
 main .page2 {
   width: 100%;
-  padding: 3rem 4rem;
+  padding: 3vw 4vw;
 }
 main .page2 .card-container {
   display: flex;
@@ -556,7 +556,7 @@ main footer .footer-bottom ul {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 1.3rem;
+  gap: 2vw;
 }
 main footer .footer-bottom ul li {
   list-style: none;

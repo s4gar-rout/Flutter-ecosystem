@@ -1,0 +1,818 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: font1;
+  src: url(./Assets/Fonts/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjIUvQ.woff2);
+}
+@font-face {
+  font-family: font2;
+  src: url(./Assets/Fonts/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2);
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  width: 100%;
+  overflow-x: hidden;
+}
+main .top {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  z-index: 999;
+  background: linear-gradient(124.64deg, #027dfd, #833ef2);
+  padding: 1.2vw;
+  text-align: center;
+}
+main .top h1 {
+  font-family: font1;
+  font-size: 1vw;
+  font-weight: 900;
+  color: white;
+}
+main nav {
+  position: fixed;
+  top: 30px;
+  z-index: 999;
+  width: 100%;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0px 1px 4px rgba(0, 0, 0, 0.223);
+}
+main nav .nav-left {
+  padding: 1rem;
+  margin-left: 1rem;
+}
+main nav .nav-left img {
+  height: 1.5rem;
+}
+main nav .nav-right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.3rem;
+}
+main nav .nav-right h1 {
+  font-family: font1;
+  font-size: 1vw;
+  font-weight: 900;
+  color: #4a4a4a;
+}
+main nav .nav-right button {
+  padding: 0.4rem 1rem;
+  background-color: #0468d7;
+  color: white;
+  border: none;
+  border-radius: 2rem;
+  font-family: font1;
+  font-size: 0.7rem;
+  font-weight: 900;
+  margin-right: 2rem;
+}
+main nav .nav-right i {
+  font-size: 0.8rem;
+}
+main nav .menu-i {
+  display: none;
+}
+main .page1 {
+  width: 100%;
+  background: linear-gradient(35deg, #fcdde8, #f3fcff 60%);
+}
+main .page1 .hero {
+  padding-top: 7rem;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main .page1 .hero .hero-left {
+  padding-top: 5rem;
+  width: 50%;
+  margin-bottom: 6rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main .page1 .hero .hero-left h1 {
+  font-family: font1;
+  font-size: 4.7vw;
+  font-weight: 900;
+  color: black;
+  line-height: 1;
+  margin-left: 7rem;
+  width: 80%;
+}
+main .page1 .hero .hero-right {
+  width: 50%;
+}
+main .page1 .hero .hero-right img {
+  width: 80%;
+}
+main .page1 .page1-btm {
+  margin-top: 4.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 3rem;
+}
+main .page1 .page1-btm P {
+  font-family: font1;
+  font-size: 2.5vw;
+  font-weight: 300;
+  width: 80%;
+  text-align: center;
+}
+main .page2 {
+  width: 100%;
+  padding: 3rem 4rem;
+}
+main .page2 .card-container {
+  display: flex;
+  align-items: center;
+  justify-content: "";
+  gap: 2rem;
+  align-items: flex-start;
+}
+main .page2 .card-container .card {
+  display: flex;
+  align-items: center;
+  justify-content: "";
+  align-items: start;
+  flex-direction: column;
+  width: 30%;
+}
+main .page2 .card-container .card hr {
+  margin-left: 1rem;
+  width: 100%;
+  border-top: 3px solid #e8eaed;
+}
+main .page2 .card-container .card h1 {
+  font-family: font1;
+  font-size: 2vw;
+  font-weight: 900;
+  margin-left: 1rem;
+  margin-top: 1rem;
+}
+main .page2 .card-container .card p {
+  margin-left: 1rem;
+  font-family: font1;
+  font-size: 1.4vw;
+  font-weight: 300;
+  color: #4a4a4a;
+  margin-top: 1rem;
+  width: 90%;
+}
+main .page2 .card-container .card .card-img {
+  width: 100%;
+  margin-top: 4rem;
+}
+main .page2 .card-container .card .card-img img {
+  width: 100%;
+}
+main .page3 {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 5rem;
+}
+main .page3 .page3-left {
+  padding-left: 7rem;
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: "";
+  align-items: start;
+  flex-direction: column;
+  height: 100%;
+}
+main .page3 .page3-left h4 {
+  font-family: font1;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #4a4a4a;
+}
+main .page3 .page3-left h1 {
+  font-family: font1;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-top: 0.6rem;
+}
+main .page3 .page3-left p {
+  font-family: font1;
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: #4a4a4a;
+  width: 90%;
+  margin-top: 1rem;
+  line-height: 1.4;
+}
+main .page3 .page3-left .page3-left-bottom {
+  margin-top: 1.5rem;
+}
+main .page3 .page3-left button {
+  padding: 0.4rem 1rem;
+  background-color: #0468d7;
+  color: white;
+  border: none;
+  border-radius: 2rem;
+  background-color: white;
+  border: 0.5px solid #0468d7;
+  font-family: font1;
+  font-size: 0.6rem;
+  font-weight: 500;
+  color: #0468d7;
+}
+main .page3 .page3-left a {
+  text-decoration: none;
+  font-family: font1;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: black;
+  margin-left: 1rem;
+}
+main .page3 .page3-right {
+  width: 50%;
+  padding-left: 3rem;
+}
+main .page3 .page3-right img {
+  width: 70%;
+}
+main .page4 {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(35deg, #fcfce2 40%, #f5fbfe 90%);
+  padding: 4rem;
+}
+main .page4 .page4-left {
+  width: 40%;
+  padding-left: 3rem;
+}
+main .page4 .page4-left img {
+  width: 100%;
+}
+main .page4 .page4-right {
+  margin-left: 2rem;
+  width: 60%;
+  display: flex;
+  align-items: center;
+  justify-content: "";
+  align-items: start;
+  flex-direction: column;
+  height: 100%;
+}
+main .page4 .page4-right h4 {
+  font-family: font1;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #4a4a4a;
+}
+main .page4 .page4-right h1 {
+  font-family: font1;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-top: 0.6rem;
+}
+main .page4 .page4-right p {
+  font-family: font1;
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: #4a4a4a;
+  width: 90%;
+  margin-top: 1rem;
+  line-height: 1.4;
+}
+main .page4 .page4-right button {
+  margin-top: 1.5rem;
+  padding: 0.4rem 1rem;
+  background-color: #0468d7;
+  color: white;
+  border: none;
+  border-radius: 2rem;
+  font-family: font1;
+  font-size: 0.6rem;
+  font-weight: 500;
+}
+main .page5 {
+  margin-top: 5rem;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 5rem;
+}
+main .page5 .page5-left {
+  padding-left: 7rem;
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: "";
+  align-items: start;
+  flex-direction: column;
+  height: 100%;
+}
+main .page5 .page5-left h4 {
+  font-family: font1;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #4a4a4a;
+}
+main .page5 .page5-left h1 {
+  font-family: font1;
+  font-size: 2.6rem;
+  font-weight: 700;
+  margin-top: 0.6rem;
+  width: 70%;
+}
+main .page5 .page5-left p {
+  font-family: font1;
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: #4a4a4a;
+  width: 90%;
+  margin-top: 1rem;
+  line-height: 1.4;
+}
+main .page5 .page5-left button {
+  padding: 0.4rem 1rem;
+  background-color: #0468d7;
+  color: white;
+  border: none;
+  border-radius: 2rem;
+  margin-top: 1.5rem;
+  background-color: white;
+  border: 0.5px solid #0468d7;
+  font-family: font1;
+  font-size: 0.6rem;
+  font-weight: 500;
+  color: #0468d7;
+}
+main .page5 .page5-left a {
+  text-decoration: none;
+  font-family: font1;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: black;
+  margin-left: 1rem;
+}
+main .page5 .page5-right {
+  width: 50%;
+  padding-left: 3rem;
+}
+main .page5 .page5-right img {
+  width: 70%;
+}
+main .page6 {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(35deg, #fcfce2 40%, #f5fbfe 90%);
+  padding: 3rem;
+}
+main .page6 .page6-left {
+  width: 40%;
+  padding-left: 3rem;
+}
+main .page6 .page6-left img {
+  width: 100%;
+}
+main .page6 .page6-right {
+  margin-left: 2rem;
+  width: 60%;
+  display: flex;
+  align-items: center;
+  justify-content: "";
+  align-items: start;
+  flex-direction: column;
+  height: 100%;
+}
+main .page6 .page6-right h4 {
+  font-family: font1;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #4a4a4a;
+}
+main .page6 .page6-right h1 {
+  font-family: font1;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-top: 0.6rem;
+}
+main .page6 .page6-right p {
+  font-family: font1;
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: #4a4a4a;
+  width: 90%;
+  margin-top: 1rem;
+  line-height: 1.4;
+}
+main .page6 .page6-right button {
+  margin-top: 1.5rem;
+  padding: 0.4rem 1rem;
+  background-color: #0468d7;
+  color: white;
+  border: none;
+  border-radius: 2rem;
+  font-family: font1;
+  font-size: 0.6rem;
+  font-weight: 500;
+}
+main .page7 {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 4rem;
+}
+main .page7 .text {
+  width: 100%;
+  padding: 3rem 3.5rem;
+  border-radius: 1.5rem;
+  background-color: #0b244a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-items: start;
+  flex-direction: column;
+  color: #fff;
+  background-image: url(./Assets/Imagess/get-started-background.png);
+  background-position: 100% 50%;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+main .page7 .text h1 {
+  font-family: font1;
+  font-size: 2.7rem;
+  font-weight: 600;
+}
+main .page7 .text p {
+  font-family: font1;
+  font-size: 0.8rem;
+  font-weight: 400;
+  margin-top: 0.6rem;
+}
+main .page7 .text .btns button {
+  margin-top: 2rem;
+  padding: 0.4rem 1rem;
+  background-color: #0468d7;
+  color: white;
+  border: none;
+  border-radius: 2rem;
+  background-color: white;
+  color: #027dfd;
+  font-family: font1;
+  font-size: 0.6rem;
+  font-weight: 600;
+}
+main .page7 .text .btns a {
+  margin-left: 1rem;
+  font-family: font1;
+  font-size: 0.8rem;
+  font-weight: 400;
+  text-decoration: none;
+  color: white;
+}
+main footer {
+  padding: 0 2rem;
+  width: 100%;
+  background-color: #f8f9fa;
+}
+main footer .footer-top {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+main footer .footer-top .ftop-img {
+  width: 40%;
+}
+main footer .footer-top .ftop-img img {
+  margin-bottom: 6rem;
+  width: 25%;
+}
+main footer .footer-top .ftop-links {
+  width: 60%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 3rem 4rem;
+  align-items: flex-start;
+}
+main footer .footer-top .ftop-links .links ul {
+  list-style: none;
+}
+main footer .footer-top .ftop-links .links ul h3 {
+  font-family: font1;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+}
+main footer .footer-top .ftop-links .links ul li {
+  margin-top: 0.5rem;
+  font-family: font1;
+  font-size: 0.7rem;
+  font-weight: 400;
+  color: #4a4a4a;
+}
+main footer .footer-logos {
+  width: 100%;
+  border-bottom: 0.6px solid rgba(0, 0, 0, 0.171);
+  padding-bottom: 1.5rem;
+}
+main footer .footer-logos i {
+  margin-right: 1rem;
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
+main footer .footer-bottom {
+  margin-top: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding-bottom: 2rem;
+}
+main footer .footer-bottom p {
+  font-family: font1;
+  font-size: 0.6rem;
+  font-weight: 400;
+  width: 70%;
+}
+main footer .footer-bottom ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.3rem;
+}
+main footer .footer-bottom ul li {
+  list-style: none;
+  font-family: font1;
+  font-size: 0.6rem;
+  font-weight: 400;
+}
+
+@media (max-width: 600px) {
+  main {
+    overflow-x: hidden;
+    width: 100%;
+  }
+  main .top {
+    width: 100%;
+    padding: 1.2rem 0rem;
+  }
+  main .top h1 {
+    font-size: 0.6rem;
+  }
+  main nav {
+    width: 100%;
+    top: 4.9%;
+  }
+  main nav .nav-right h1,
+  main nav .nav-right i,
+  main nav .nav-right button {
+    display: none;
+  }
+  main nav .menu-i {
+    padding-right: 2rem;
+    display: block;
+    font-size: 1rem;
+  }
+  main .page1 {
+    width: 100%;
+  }
+  main .page1 .hero {
+    margin-top: 3rem;
+    flex-direction: column-reverse;
+    width: 100%;
+  }
+  main .page1 .hero .hero-right {
+    width: 100%;
+  }
+  main .page1 .hero .hero-right img {
+    width: 100%;
+  }
+  main .page1 .hero .hero-left {
+    padding-top: 4rem;
+    width: 100%;
+    padding-bottom: 0rem;
+  }
+  main .page1 .hero .hero-left h1 {
+    margin-left: 0;
+    font-size: 2rem;
+    text-align: center;
+  }
+  main .page1 .page1-btm {
+    width: 100%;
+    margin-top: 1vh;
+  }
+  main .page1 .page1-btm p {
+    font-size: 2rem;
+    text-align: center;
+  }
+  main .page2 {
+    margin-top: 2rem;
+    padding: 1rem;
+  }
+  main .page2 .card-container {
+    flex-direction: column;
+  }
+  main .page2 .card-container .card {
+    width: 100%;
+  }
+  main .page2 .card-container .card h1 {
+    font-size: 3vh;
+  }
+  main .page2 .card-container .card p {
+    font-size: 2vh;
+  }
+  main .page2 .card-container .card hr {
+    margin-left: 0;
+  }
+  main .page3 {
+    width: 100%;
+    flex-direction: column-reverse;
+    padding-bottom: 0;
+  }
+  main .page3 .page3-left {
+    padding-left: 1rem;
+    flex-direction: column;
+    width: 100%;
+  }
+  main .page3 .page3-left .page3-left-bottom {
+    padding-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+  }
+  main .page3 .page3-left .page3-left-bottom a {
+    margin-left: 0rem;
+    margin-top: 1rem;
+    font-size: 1rem;
+  }
+  main .page3 .page3-right {
+    margin-left: 0rem;
+    width: 100%;
+  }
+  main .page3 .page3-right img {
+    width: 90%;
+  }
+  main .page4 {
+    margin-top: 3rem;
+    flex-direction: column;
+    width: 100%;
+    padding: 4rem 0;
+  }
+  main .page4 .page4-right {
+    width: 100%;
+    margin-top: 3rem;
+  }
+  main .page4 .page4-right h4 {
+    font-size: 2.5vh;
+  }
+  main .page4 .page4-right h1 {
+    font-size: 3vh;
+    margin-top: 2rem;
+  }
+  main .page4 .page4-right p {
+    font-size: 1.8vh;
+    text-align: left;
+    margin-top: 2rem;
+  }
+  main .page4 .page4-left {
+    padding-left: 0rem;
+    width: 100%;
+  }
+  main .page4 .page4-left img {
+    width: 100%;
+  }
+  main .page5 {
+    width: 100%;
+    flex-direction: column-reverse;
+  }
+  main .page5 .page5-right {
+    padding-left: 0rem;
+    width: 100%;
+  }
+  main .page5 .page5-right img {
+    width: 100%;
+  }
+  main .page5 .page5-left {
+    padding-left: 2rem;
+    width: 100%;
+  }
+  main .page5 .page5-left p {
+    margin-top: 2rem;
+    font-size: 1.9vh;
+    width: 85%;
+  }
+  main .page5 .page5-left h1 {
+    line-height: 1;
+  }
+  main .page6 {
+    margin-left: 0rem;
+    flex-direction: column;
+    width: 100%;
+  }
+  main .page6 .page6-left {
+    width: 100%;
+    padding-left: 0rem;
+  }
+  main .page6 .page6-left img {
+    width: 100%;
+  }
+  main .page6 .page6-right {
+    margin-left: 0;
+    margin-top: 2rem;
+    width: 100%;
+  }
+  main .page6 .page6-right h4 {
+    font-size: 2vh;
+  }
+  main .page6 .page6-right h1 {
+    width: 100%;
+    font-size: 4.5vh;
+    line-height: 1;
+  }
+  main .page6 .page6-right p {
+    font-size: 2vh;
+  }
+  main .page7 {
+    width: 100%;
+    padding: 4rem 1.1rem;
+  }
+  main .page7 .text {
+    padding: 5.5rem 3.5rem;
+  }
+  main .page7 .text p {
+    font-size: 2vh;
+  }
+  main footer {
+    width: 100%;
+  }
+  main footer .footer-top {
+    width: 100%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+  }
+  main footer .footer-top .ftop-img {
+    margin-top: 2rem;
+    width: 100%;
+  }
+  main footer .footer-top .ftop-img img {
+    width: 38%;
+    margin-bottom: 3rem;
+  }
+  main footer .footer-top .ftop-links {
+    flex-direction: column;
+    padding: 0rem 0rem;
+    justify-content: center;
+    gap: 3rem;
+  }
+  main footer .footer-top .ftop-links .links ul h3 {
+    font-size: 2vh;
+    margin-bottom: 1rem;
+  }
+  main footer .footer-top .ftop-links .links ul li {
+    font-size: 1.6vh;
+  }
+  main footer .footer-logos {
+    margin-top: 3rem;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  main footer .footer-logos i {
+    font-size: 2.6vh;
+  }
+  main footer .footer-bottom {
+    width: 100%;
+    text-align: center;
+    flex-direction: column;
+    gap: 2rem;
+  }
+  main footer .footer-bottom p {
+    width: 100%;
+    font-size: 3.5vw;
+  }
+  main footer .footer-bottom ul li {
+    font-size: 1.6vh;
+  }
+}/*# sourceMappingURL=style.css.map */

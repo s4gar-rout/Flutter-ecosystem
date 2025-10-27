@@ -28,18 +28,18 @@ main .top {
   top: 0;
   z-index: 999;
   background: linear-gradient(124.64deg, #027dfd, #833ef2);
-  padding: 1.2vw;
+  padding: 1rem;
   text-align: center;
 }
 main .top h1 {
   font-family: font1;
-  font-size: 1vw;
+  font-size: 0.7rem;
   font-weight: 900;
   color: white;
 }
 main nav {
   position: fixed;
-  top: 6vh;
+  top: 2.5rem;
   z-index: 999;
   width: 100%;
   background-color: white;
@@ -49,22 +49,22 @@ main nav {
   box-shadow: 0px 1px 4px rgba(0, 0, 0, 0.223);
 }
 main nav .nav-left {
-  padding: 2vh;
-  margin-left: 1vw;
+  padding: 1rem;
+  margin-left: 1rem;
 }
 main nav .nav-left img {
-  height: 2vw;
+  height: 1.5rem;
 }
 main nav .nav-right {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 2vw;
+  gap: 1rem;
 }
 main nav .nav-right h1 {
   font-family: font1;
-  font-size: 1vw;
-  font-weight: 900;
+  font-size: 0.7rem;
+  font-weight: 400;
   color: #4a4a4a;
 }
 main nav .nav-right button {
@@ -74,12 +74,12 @@ main nav .nav-right button {
   border: none;
   border-radius: 2rem;
   font-family: font1;
-  font-size: 1vw;
+  font-size: 0.7rem;
   font-weight: 500;
-  margin-right: 2vw;
+  margin-right: 1rem;
 }
 main nav .nav-right i {
-  font-size: 1.3vw;
+  font-size: 0.7rem;
 }
 main nav .menu-i {
   display: none;
@@ -89,27 +89,27 @@ main .page1 {
   background: linear-gradient(35deg, #fcdde8, #f3fcff 60%);
 }
 main .page1 .hero {
-  padding-top: 20vh;
+  padding-top: 6rem;
   width: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 main .page1 .hero .hero-left {
-  padding-top: 8vw;
+  padding-top: 6rem;
   width: 50%;
-  margin-bottom: 10vw;
+  margin-bottom: 6rem;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 main .page1 .hero .hero-left h1 {
   font-family: font1;
-  font-size: 5vw;
+  font-size: 3rem;
   font-weight: 900;
   color: black;
   line-height: 1;
-  margin-left: 7vw;
+  margin-left: 2rem;
   width: 60%;
 }
 main .page1 .hero .hero-right {
@@ -119,22 +119,22 @@ main .page1 .hero .hero-right img {
   width: 80%;
 }
 main .page1 .page1-btm {
-  margin-top: 4vw;
+  margin-top: 3rem;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding-bottom: 7vw;
+  padding-bottom: 5rem;
 }
 main .page1 .page1-btm P {
   font-family: font1;
-  font-size: 2.5vw;
+  font-size: 1.5rem;
   font-weight: 300;
   width: 80%;
   text-align: center;
 }
 main .page2 {
   width: 100%;
-  padding: 3vw 4vw;
+  padding: 1rem 2rem;
 }
 main .page2 .card-container {
   display: flex;
@@ -158,15 +158,15 @@ main .page2 .card-container .card hr {
 }
 main .page2 .card-container .card h1 {
   font-family: font1;
-  font-size: 2vw;
-  font-weight: 900;
+  font-size: 1rem;
+  font-weight: 700;
   margin-left: 1rem;
   margin-top: 1rem;
 }
 main .page2 .card-container .card p {
   margin-left: 1rem;
   font-family: font1;
-  font-size: 1.4vw;
+  font-size: 0.8rem;
   font-weight: 300;
   color: #4a4a4a;
   margin-top: 1rem;

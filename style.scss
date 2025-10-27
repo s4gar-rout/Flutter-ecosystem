@@ -51,18 +51,18 @@ main {
     top: 0;
     z-index: 999;
     background: linear-gradient(124.64deg, #027dfd, #833ef2);
-    padding: 1.2vw;
+    padding: 1rem;
     text-align: center;
 
     h1 {
-      @include fnt-stl(font1, 1vw, 900);
+      @include fnt-stl(font1, 0.7rem, 900);
       color: white;
     }
   }
 
   nav {
     position: fixed;
-    top: 6vh;
+    top: 2.5rem;
     z-index: 999;
     width: 100%;
     background-color: white;
@@ -70,31 +70,31 @@ main {
     box-shadow: 0px 1px 4px rgba(0, 0, 0, 0.223);
 
     .nav-left {
-      padding: 2vh;
-      margin-left: 1vw;
+      padding: 1rem;
+      margin-left: 1rem;
 
       img {
-        height: 2vw;
+        height: 1.5rem;
       }
     }
 
     .nav-right {
       @include flx-itm(center);
-      gap: 2vw;
+      gap: 1rem;
 
       h1 {
-        @include fnt-stl(font1, 1vw, 900);
+        @include fnt-stl(font1, 0.7rem, 400);
         color: #4a4a4a;
       }
 
       button {
         @include btn();
-        @include fnt-stl(font1, 1vw, 500);
-        margin-right: 2vw;
+        @include fnt-stl(font1, 0.7rem, 500);
+        margin-right: 1rem;
       }
 
       i {
-        font-size: 1.3vw;
+        font-size:0.7rem;
       }
     }
     .menu-i {
@@ -107,21 +107,21 @@ main {
     background: linear-gradient(35deg, #fcdde8, #f3fcff 60%);
 
     .hero {
-      padding-top: 20vh;
+      padding-top: 6rem;
       width: 100%;
       @include flx-itm(center);
 
       .hero-left {
-        padding-top: 8vw;
+        padding-top: 6rem;
         width: 50%;
-        margin-bottom: 10vw;
+        margin-bottom: 6rem;
         @include flx-itm(center);
 
         h1 {
-          @include fnt-stl(font1, 5vw, 900);
+          @include fnt-stl(font1, 3rem, 900);
           color: black;
           line-height: 1;
-          margin-left: 7vw;
+          margin-left: 2rem;
           width: 60%;
         }
       }
@@ -136,12 +136,12 @@ main {
     }
 
     .page1-btm {
-      margin-top: 4vw;
+      margin-top: 3rem;
       @include flx-itm(center);
-      padding-bottom: 7vw;
+      padding-bottom: 5rem;
 
       P {
-        @include fnt-stl(font1, 2.5vw, 300);
+        @include fnt-stl(font1, 1.5rem, 300);
         width: 80%;
         text-align: center;
       }
@@ -150,7 +150,7 @@ main {
 
   .page2 {
     width: 100%;
-    padding: 3vw 4vw;
+    padding: 1rem 2rem;
 
     .card-container {
       @include flx-itm();
@@ -170,13 +170,13 @@ main {
         }
 
         h1 {
-          @include fnt-stl(font1, 2vw, 900);
+          @include fnt-stl(font1, 1rem, 700);
           margin-left: 1rem;
           margin-top: 1rem;
         }
         p {
           margin-left: 1rem;
-          @include fnt-stl(font1, 1.4vw, 300);
+          @include fnt-stl(font1, 0.8rem, 300);
           color: #4a4a4a;
           margin-top: 1rem;
           width: 90%;
